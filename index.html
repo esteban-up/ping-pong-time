@@ -57,10 +57,10 @@ button:focus-visible{outline:2px solid var(--yel);outline-offset:2px}
 
 /* Flip-calendar scorecard */
 #card{position:absolute;left:50%;top:var(--top);transform:translate(-50%,-100%);z-index:4;display:flex;gap:calc(1.8vw + 46px);transform-style:preserve-3d;perspective:1200px}
-.tent{position:relative;height:calc(var(--top) - 20vh);aspect-ratio:.64;max-width:36vw}
-.tent .face{position:absolute;inset:0;transform-origin:50% 100%;transform:rotateX(5deg);border-radius:10px 10px 4px 4px;background:linear-gradient(160deg,#3a3f47,#23262c 40%,#16181c);box-shadow:0 1px 0 #ffffff26 inset,0 -1px 0 #0008 inset,0 2px 2px #0005,0 12px 20px #0006,0 30px 50px #0005;padding:11% 6.5% 6%}
+.tent{position:relative;height:calc(var(--top) - 17vh);width:calc(48vw - 23px - .9vw - max(8px,env(safe-area-inset-left)))}
+.tent .face{position:absolute;inset:0;transform-origin:50% 100%;transform:rotateX(5deg);border-radius:10px 10px 4px 4px;background:linear-gradient(160deg,#3a3f47,#23262c 40%,#16181c);box-shadow:0 1px 0 #ffffff26 inset,0 -1px 0 #0008 inset,0 2px 2px #0005,0 12px 20px #0006,0 30px 50px #0005;padding:8% 4% 3.5%}
 .tent::before{content:"";position:absolute;bottom:-4px;left:4%;right:4%;height:14px;background:#000a;border-radius:50%;filter:blur(6px)}
-.rings{position:absolute;top:1.6%;left:4%;right:4%;z-index:6;pointer-events:none}
+.rings{position:absolute;top:1.2%;left:14%;right:14%;z-index:6;pointer-events:none}
 .rings svg{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 2px 1.5px #000a)}
 .pages{position:relative;height:100%;perspective:900px;container-type:size}
 .pg{position:absolute;inset:0;overflow:hidden;display:grid;place-items:center;border-radius:6px;background:linear-gradient(#ffffff14,#0000 40%,#00000012),var(--card);color:var(--nc);box-shadow:var(--cglow),0 1px 0 #fff6 inset,0 -2px 4px #0002 inset;backface-visibility:hidden;line-height:1}
